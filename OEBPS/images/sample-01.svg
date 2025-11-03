@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f9fc"/>
+      <stop offset="100%" stop-color="#e9eef7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1400" height="900" fill="url(#bg)"/>
+  <rect x="40" y="40" width="1320" height="820" rx="8" ry="8" fill="#fff" stroke="#d0d7e2"/>
+  <rect x="40" y="100" width="1320" height="60" fill="#0b66c3"/>
+  <text x="60" y="140" font-size="34" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif" fill="#ffffff">NotebookLM のホーム画面（サンプル画像）</text>
+  <g fill="#4b5563" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif">
+    <text x="60" y="220" font-size="26">ここに実際のスクリーンショット(JPEG/PNG)を配置して差し替えてください。</text>
+    <text x="60" y="260" font-size="22">EPUB内のパス: OEBPS/images/sample-01.jpg など</text>
+  </g>
+</svg>
+

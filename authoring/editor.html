@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EPUB テンプレート エディタ</title>
+  <link rel="stylesheet" href="editor.css" />
+  <link rel="stylesheet" href="../OEBPS/styles/book.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>EPUB テンプレート エディタ</h1>
+    <div class="actions">
+      <button id="addPage">+ ページ追加</button>
+      <button id="dupPage">ページ複製</button>
+      <button id="delPage">ページ削除</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" id="pageList"></aside>
+
+    <section class="editor">
+      <div class="field">
+        <label>ページタイトル</label>
+        <input id="pageTitle" type="text" placeholder="レッスン 01 ソースをアップロードしよう" />
+      </div>
+      <div class="field">
+        <label>リード文</label>
+        <textarea id="pageLead" rows="2" placeholder="最小の操作手順を、スクリーンショットと番号付き注釈で説明します。"></textarea>
+      </div>
+
+      <div class="field image-field">
+        <label>画像（スクリーンショット）</label>
+        <input id="pageImage" type="file" accept="image/*" />
+        <div class="image-preview" id="imagePreview">
+          <div class="note">画像を選択して、画像上をクリックすると番号マーカーを追加できます。</div>
+          <img id="previewImg" alt="preview" />
+          <ol class="markers" id="previewMarkers"></ol>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>手順（画像マーカーと対応）</label>
+        <ol id="stepsList" class="steps"></ol>
+        <div class="step-actions">
+          <button id="removeLastMarker">最後のマーカーを削除</button>
+          <button id="clearMarkers">マーカーを全削除</button>
+        </div>
+      </div>
+
+      <div class="flex-cols">
+        <div class="field">
+          <label>ヒント（サイドバー）</label>
+          <textarea id="pageTip" rows="3" placeholder="ブラウザーの種類は問いません。EdgeやSafariでもOKです。"></textarea>
+        </div>
+        <div class="field">
+          <label>キーワード（カンマ区切り）</label>
+          <input id="pageKeywords" type="text" placeholder="ノートブック, アップロード, ソース" />
+        </div>
+      </div>
+
+      <div class="download">
+        <button id="downloadIndex">index.xhtml をダウンロード</button>
+        <button id="downloadNav">nav.xhtml をダウンロード</button>
+        <button id="downloadOPF">content.opf をダウンロード</button>
+        <button id="downloadCSS">book.css をダウンロード</button>
+        <button id="downloadImages">画像をまとめて保存（順にダイアログ）</button>
+      </div>
+      <p class="hint">保存時はフォルダ構成に注意: OEBPS/index.xhtml, OEBPS/styles/book.css, OEBPS/nav.xhtml, OEBPS/content.opf, OEBPS/images/各画像</p>
+    </section>
+
+    <section class="preview">
+      <h3>ライブプレビュー</h3>
+      <iframe id="previewFrame" title="preview"></iframe>
+    </section>
+  </main>
+
+  <script src="editor.js"></script>
+</body>
+</html>

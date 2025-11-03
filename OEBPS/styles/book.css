@@ -1,0 +1,59 @@
+:root {
+  --accent: #0b66c3;
+  --accent-2: #e91e63;
+  --tip-bg: #f2f8ff;
+  --tip-border: #cfe4ff;
+  --keyword-bg: #eef8ea;
+  --keyword-border: #bfe1b3;
+  --text: #222;
+}
+
+html, body { margin:0; padding:0; }
+body {
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans CJK JP", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.8;
+  -webkit-text-size-adjust: 100%;
+  word-break: break-word;
+}
+
+h1, h2, h3 { line-height: 1.3; }
+h1 { font-size: 1.8rem; margin: 1.2rem 0 0.6rem; }
+h2 { font-size: 1.4rem; margin: 1.2rem 0 0.6rem; color: var(--accent); }
+.lead { margin-top: .2rem; }
+
+.subtitle { opacity:.85; }
+.small { font-size: .85rem; opacity: .9; }
+.keep { break-inside: avoid; }
+.pagebreak { break-before: page; page-break-before: always; }
+
+.tip, .keyword {
+  border-left: .28rem solid var(--tip-border);
+  background: var(--tip-bg);
+  padding: .8rem .9rem;
+  margin: 1rem 0;
+  border-radius: .25rem;
+}
+.tip-title { margin: 0 0 .3rem; font-weight: 700; }
+.keyword { background: var(--keyword-bg); border-color: var(--keyword-border); }
+.keyword-title { margin: 0 0 .3rem; font-weight: 700; }
+
+.figure-steps figure { margin: .8rem 0; position: relative; }
+.figure-steps img { max-width: 100%; height: auto; display: block; border: 1px solid #ddd; }
+.figure-steps { position: relative; }
+.markers { list-style: none; padding:0; margin:0; }
+.markers li { position: absolute; left: var(--x); top: var(--y); transform: translate(-50%, -50%); }
+.markers li span {
+  display: inline-block; min-width: 1.6rem; height: 1.6rem;
+  padding: .1rem .3rem; border-radius: 999px; background: var(--accent-2);
+  color: #fff; font-weight: 700; text-align: center;
+  box-shadow: 0 1px 2px rgba(0,0,0,.2); font-size: .95rem; line-height: 1.6rem;
+}
+
+.steps { counter-reset: step; margin: .6rem 0 0; padding-left: 0; }
+.steps li { list-style: none; margin: .35rem 0; }
+.badge { display: inline-block; min-width: 1.3rem; height: 1.3rem; line-height: 1.3rem; text-align: center; border-radius: 999px; color:#fff; background: var(--accent-2); font-weight: 700; margin-right: .4rem; font-size: .85rem; }
+
+img { image-rendering: auto; }
+a { color: var(--accent); text-decoration: none; }
+
